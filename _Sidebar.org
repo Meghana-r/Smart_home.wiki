@@ -1,4 +1,4 @@
 * [[https://github.com/Meghana-r/Smart_home/wiki/HomeMatic][HomeMatic]]
-** [[https://github.com/Meghana-r/Smart_home/wiki/Installation][Installation]]
-** [https://github.com/Meghana-r/Smart_home/wiki/known-Errors][Known Errors]]
-** Knowledge Base
+ * [[https://github.com/Meghana-r/Smart_home/wiki/Installation][Installation]]
+ * [[https://github.com/Meghana-r/Smart_home/wiki/known-Errors][Known Errors]]
+* Knowledge Base
