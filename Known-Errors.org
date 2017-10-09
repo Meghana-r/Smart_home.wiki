@@ -5,12 +5,12 @@
 System.TypeInitializationException occurred
   HResult=0x80131534
   Message=The type initializer for 'Emgu.CV.CvInvoke' threw an exception.
-#+END_QUOTE
+ #+END_QUOTE
 
 - Inner Exception 1
-#+BEGIN_QUOTE
+ #+BEGIN_QUOTE
 DllNotFoundException: Unable to load DLL 'cvextern': The specified module could not be found. (Exception from HRESULT: 0x8007007E)
-#+END_QUOTE
+ #+END_QUOTE
 
 - Solution
-Copy the unmanaged dll files (this is step 4 of the Installation)
+ - Copy the unmanaged dll files (this is step 4 of the Installation)
