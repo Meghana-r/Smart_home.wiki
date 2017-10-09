@@ -2,4 +2,4 @@
 1. Install Microsoft Visual Studio 2017 Community Edition
 2. Install [[https://downloads.sourceforge.net/project/emgucv/emgucv/3.2/libemgucv-windesktop-3.2.0.2682.exe?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Femgucv%2Ffiles%2F&ts=1507538509&use_mirror=excellmedia][Emgu CV (version 3.2.0.2682)]].
 3. Install [[https://github.com/IgnaceMaes/MaterialSkin][MaterialSkin]] from the NuGet Package Manager in VS. [[https://www.nuget.org/packages/MaterialSkin.Updated/][(NuGet Link)]]
-4. Copy [[http://www.emgu.com/wiki/index.php/Download_And_Installation#Open_CV_unmanaged_dll][unmanaged dll]] from Emgu CV installation directory to your projects */bin/Debug* directory
+4. Copy [[http://www.emgu.com/wiki/index.php/Download_And_Installation#Open_CV_unmanaged_dll][unmanaged dll]] from Emgu CV installation directory to your projects __/bin/Debug__ directory
